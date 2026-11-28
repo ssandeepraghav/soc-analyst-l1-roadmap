@@ -1,4 +1,4 @@
-# Day 1 — Nov 29, 2026: Home Lab Verification
+# Day 1 — Nov 28, 2026: Home Lab Verification
 
 ## What I did
 - Verified full lab topology: TUF (host), HP (physical Linux server), Win11-Lab (VM), 
