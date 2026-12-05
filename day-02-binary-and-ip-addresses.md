@@ -1,3 +1,5 @@
+# Day 2: Binary and IP addresses
+
 - **Track:** SOC Analyst L1 and VAPT foundation
 - **Completed:** Sat Dec 5, 2026
 - **Lab:** paper and Windows Calculator (Programmer mode). No systems were attacked or scanned.
