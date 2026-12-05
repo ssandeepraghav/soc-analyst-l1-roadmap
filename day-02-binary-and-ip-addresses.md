@@ -1,9 +1,6 @@
-# Day 2: Binary and IP addresses
-
-**Track:** SOC Analyst L1 and VAPT foundation
-**Completed:** Sat Dec 5, 2026
-**Lab:** paper and Windows Calculator (Programmer mode). No systems were attacked or scanned.
-
+- **Track:** SOC Analyst L1 and VAPT foundation
+- **Completed:** Sat Dec 5, 2026
+- **Lab:** paper and Windows Calculator (Programmer mode). No systems were attacked or scanned.
 ## Objective
 Convert between decimal and binary by hand, read an IPv4 address as four 8-bit octets, and explain why an octet can't exceed 255.
 
