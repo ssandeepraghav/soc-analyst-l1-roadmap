@@ -1,3 +1,5 @@
+# Day 1: How computers and networks talk
+
 - **Track:** SOC Analyst L1 and VAPT foundation
 - **Lab run:** Fri Dec 4 to Sat Dec 5, 2026
 - **Scope:** my own lab only (Windows host, two VirtualBox VMs, one Ubuntu laptop, one router used as a switch)
